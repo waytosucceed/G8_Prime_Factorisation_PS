@@ -1,0 +1,282 @@
+{
+  "heading": "G8_Prime Factorisation",
+  "topics": [
+    {
+      "heading": "Prime Factorisation",
+      "questions": [
+ {
+    "questionNo": 1,
+    "question": [
+      "Which of the following is the correct prime factorization of 540?"
+    ],
+    "options": [
+      { "text": "2² × 3³ × 5" },
+      { "text": "2² × 3² × 5" },
+      { "text": "2³ × 3² × 5" },
+      { "text": "2 × 3³ × 5" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Factorize 280 and select the correct prime factorization."
+    ],
+    "options": [
+      { "text": "2³ × 5 × 7" },
+      { "text": "2⁴ × 5 × 7" },
+      { "text": "2² × 5 × 7" },
+      { "text": "2⁴ × 35" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Prime factors of 20 are: ______ and ______"
+    ],
+    "input":["",""],
+    "unorderedIndices":[0,1],
+    "answer": ["2", "5"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Prime factors of 35 are: ______ and ______"
+    ],
+    "input":["",""],
+    "unorderedIndices":[0,1],
+    "answer": ["5", "7"]
+  },
+  {
+  "questionNo": 5,
+  "type": "tree",
+  "question": "Complete the tree by filling the missing numbers:",
+  "tree": {
+    "value": "_",
+    "answer": "60",
+    "children": [
+      {
+        "value": "6",
+        "children": [
+          {
+            "value": "_",
+            "answer": "2",
+            "children": []
+          },
+          {
+            "value": "_",
+            "answer": "3",
+            "children": []
+          }
+        ]
+      },
+      {
+        "value": "10",
+        "children": [
+          {
+            "value": "_",
+            "answer": "2",
+            "children": []
+          },
+          {
+            "value": "_",
+            "answer": "5",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "correctImage": "./assests/images/question/tree1.png"
+  
+},
+{
+    "questionNo": 6,
+    "question": [
+      "Determine the GCD of 12, 20, and 28.<br>Factors of 12: 1, 2, 3, 4, 6, 12<br>Factors of 20: 1, 2, 4, 5, 10, 20<br>Factors of 28: 1, 2, 4, 7, 14, 28"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "4" },
+      { "text": "10" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Aarav is trying to find the HCF of 16 and 28 using prime factorisation. Help him complete the blanks.<br>16 = ______ × ______ × ______ × ______<br>28 = ______ × ______ × ______<br><br>16 = 2<sup>______</sup><br><br>28 = 2<sup>______</sup> × 7<sup>______</sup><br>HCF = ______"
+    ],
+    "input":["","","","","","","","","","",""],
+    "unorderedIndices":[0,1,2,3,4,5,6],
+    "answer": ["2", "2","2","2","2","2","7","4","2","1","4"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Meera is trying to find the HCF of 27 and 45 using prime factorisation. Help him complete the blanks.<br>27 = ______ × ______ × ______<br>45 = ______ × ______ × ______<br><br>27 = 3<sup>______</sup><br><br>45 = 3<sup>______</sup> × 5<sup>______</sup><br>HCF = ______"
+    ],
+    "input":["","","","","","","","","","",""],
+    "unorderedIndices":[0,1,2,3,4,5],
+    "answer": ["3","3","3","3","3","5","3","2","1","9"]
+  },
+{
+    "questionNo": 9,
+    "question": [
+      "The prime factorizations of 18 and 30 are given:<br>18 = 2 × 3² and 30 = 2 × 3 × 5<br>Zayn says: HCF = 2¹ × 3¹ = 2 × 3 = 6.<br>Which of the following is correct?"
+    ],
+    "options": [
+      { "text": "Zayn is correct" },
+      { "text": "Zayn is incorrect because he should take the highest powers" },
+      { "text": "Zayn is incorrect because 5 must be included" },
+      { "text": "Zayn is incorrect because HCF is the product of all primes" }
+    ],
+    "answer": 0
+  },
+{
+    "questionNo": 10,
+    "question": [
+      "The prime factorizations of 24 and 36 are given:<br>24 = 2³ × 3 and 36 = 2² × 3²<br>Liam says:HCF = 2³ × 3² = 8 × 9 = 72.”<br>Which of the following is correct?"
+    ],
+    "options": [
+      { "text": "Liam is correct" },
+      { "text": "Liam is incorrect because he should take the smallest powers of common primes" },
+      { "text": "Liam is incorrect because 24 and 36 have no common factors" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+{
+    "questionNo": 11,
+    "question": [
+      "The prime factorizations of two numbers are:<br>A = 2⁵ × 3² × 5<br>B = 2³ × 3 × 7<br>Statement: The highest common factor (HCF) of A and B is 2 × 3."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The prime factorizations of two numbers are:<br>P = 3⁴ × 5² × 11<br>Q = 3² × 5 × 7<br>Statement: The highest common factor (HCF) of P and Q is 3² × 5 × 7 × 11."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The prime factorizations of three numbers are:<br>X = 2⁴ × 3³ × 5<br>Y = 2² × 3² × 7<br>Z = 2³ × 3 × 11<br>Statement: The GCF of X, Y, and Z is 2² × 3."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The prime factorizations of three numbers are:<br>M = 2³ × 5² × 7<br>N = 2² × 5 × 7²<br>O = 2 × 5³ × 7<br>Statement: The highest common factor (HCF) of M, N, and O is 2 × 5 × 7."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "The prime factorizations of two numbers are:<br>R = 2⁴ × 3 × 5²<br>S = 2² × 3² × 5<br>Statement: The highest common factor (HCF) of R and S is 2⁴ × 3² × 5²."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "How many common prime factors do the numbers 45 and 75 have?"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "0" }
+    ],
+    "answer": 1
+  },
+
+  {
+  "questionNo": 17,
+  "question": [
+    "Write the missing values in the given ladder."
+  ],
+  "type": "lcm-division",
+  "numbers": [],
+  "steps": [
+    { "divisor": "2", "values": ["48","60","72"] },
+    { "divisor": "2", "values": ["24","_","36"] },
+    { "divisor": "_", "values": ["12","_","18"] },
+    { "divisor": null, "values": ["4","_","6"] }
+  ],
+  "answer": ["30","3","15","5"]
+},
+{
+  "questionNo": 18,
+  "question": [
+    "Write the missing values in the given ladder."
+  ],
+  "type": "lcm-division",
+  "numbers": [],
+  "steps": [
+    { "divisor": "2", "values": ["72","96","120"] },
+    { "divisor": "_", "values": ["36","_","60"] },
+    { "divisor": "3", "values": ["18","_","30"] },
+    { "divisor": "2", "values": ["6","_","10"] },
+    { "divisor": null, "values": ["3","_","_"] }
+  ],
+  "answer": ["2","48","24","8","4","5"]
+},
+  {
+    "questionNo": 19,
+    "question": [
+      "What is the HCF of 84, 126 and 210?"
+    ],
+    "options": [
+      { "text": "7" },
+      { "text": "14" },
+      { "text": "21" },
+      { "text": "42" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Find the HCF of 72, 108 and 180."
+    ],
+    "options": [
+      { "text": "36" },
+      { "text": "24" },
+      { "text": "18" },
+      { "text": "12" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
+
